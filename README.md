@@ -25,6 +25,6 @@ What's in this repository
 dropout_prediction.ipynb: the full notebook, covering EDA, cleaning, modelling, evaluation and the fairness check
 data.csv: the UCI dataset
 README.md: this file
-How to run it
 
+How to run it:
 Open dropout_prediction.ipynb in Google Colab or Jupyter with data.csv in the same folder (in Colab, upload it to the Files panel). Then run all the cells. I used random_state=42 throughout, so you should get the same results. The code uses pandas, NumPy, Matplotlib, seaborn and scikit-learn, all of which come pre-installed in Colab.
